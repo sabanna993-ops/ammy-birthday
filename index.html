@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happiest 23rd Bday to My Fav Listener ✨💝</title>
+
+<!-- Google Fonts: Journal-like font -->
+<link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    background-color: #FFDAB9; /* Peach background */
+    font-family: 'Indie Flower', cursive;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+  }
+
+  h1 {
+    font-size: 2.5em;
+    margin-top: 40px;
+  }
+
+  p {
+    font-size: 1.2em;
+    margin: 20px auto;
+    max-width: 600px;
+  }
+
+  .gallery {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 20px;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .gallery img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+
+  /* Fullscreen modal */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+  }
+
+  .modal img {
+    margin: auto;
+    display: block;
+    max-width: 90%;
+    max-height: 80%;
+    border-radius: 15px;
+  }
+
+  .close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+</style>
+</head>
+
+<body>
+<h1>Happiest 23rd Bday to My Fav Listener ✨💝</h1>
+
+<p>Happiest birthday bhoot 🐱 pta h ky starting se mereko yhi lga ap bht khadus or rude ho 🤡🙏🏻 but ab jaise jaise bond acha hua to ye bhi realise hua ap rude to ni ho 😹 bs thode boring ho 19s vale or mere listener bhi 🙂‍↔️ mereko bs acha lgta 😗 sb kuch share Krna or ek aap ho jo bs mereko hamesha ghost hi krte 💁🏻 sudhr jao ni to aunty ko complaint krungi apki 🐥 btw happy 23rd bdayy 😋 CS sahiba</p>
+
+<div class="gallery">
+  <img src="photo1.jpg" alt="Photo 1" onclick="openModal(this.src)">
+  <img src="photo2.jpg" alt="Photo 2" onclick="openModal(this.src)">
+  <img src="photo3.jpg" alt="Photo 3" onclick="openModal(this.src)">
+  <img src="photo4.jpg" alt="Photo 4" onclick="openModal(this.src)">
+  <img src="photo5.jpg" alt="Photo 5" onclick="openModal(this.src)">
+</div>
+
+<!-- Modal for fullscreen image -->
+<div id="modal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img id="modal-img" src="">
+</div>
+
+<script>
+function openModal(src) {
+  document.getElementById('modal').style.display = 'block';
+  document.getElementById('modal-img').src = src;
+}
+
+function closeModal() {
+  document.getElementById('modal').style.display = 'none';
+}
+</script>
+</body>
+</html>
